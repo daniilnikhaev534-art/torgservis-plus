@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ТоргСервис Плюс — Ремонт бытовой техники в Старом Осколе</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="container top-row">
+      <div class="logo-block">
+        <span class="badge">СЕРВИСНЫЙ ЦЕНТР</span>
+        <strong>ТОРГСЕРВИС ПЛЮС</strong>
+      </div>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#diag">Диагностика</a>
+        <a href="#rules">Условия работы</a>
+        <a href="#request">Вызов мастера</a>
+      </nav>
+      <a href="tel:+79511555805" class="tel-pill">+7 (951) 155-58-05</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-split">
+        <div>
+          <p class="mono">СТАРЫЙ ОСКОЛ · РЕМОНТ БЫТОВОЙ ТЕХНИКИ</p>
+          <h1>Выездной ремонт крупной и мелкой бытовой техники с гарантией</h1>
+          <p class="lead">
+            Обслуживаем стиральные и посудомоечные машины, холодильники, духовые шкафы и электронику в Старом Осколе. Диагностика на месте, подбор запчастей и согласование сметы до начала ремонта.
+          </p>
+          <div class="actions">
+            <a href="#diag" class="btn-blue">Подобрать поломку</a>
+            <a href="#request" class="btn-border">Вызвать мастера</a>
+          </div>
+        </div>
+        <div class="spec-panel">
+          <div class="spec-head">ПАСПОРТ СЕРВИСА</div>
+          <div class="spec-line"><span>Город</span><strong>Старый Оскол</strong></div>
+          <div class="spec-line"><span>Телефон</span><strong>+7 (951) 155-58-05</strong></div>
+          <div class="spec-line"><span>Почта</span><strong>torgsplus.2024@yandex.ru</strong></div>
+          <div class="spec-line"><span>Юрлицо</span><strong>ООО «ТОРГСЕРВИС ПЛЮС»</strong></div>
+          <div class="spec-line"><span>ИНН</span><strong>3100039800</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="diag" class="section">
+      <div class="container">
+        <p class="mono">ИНТЕРАКТИВНЫЙ ПОДБОР</p>
+        <h2>Экспресс-диагностика поломки</h2>
+        <div class="diag-grid">
+          <div class="diag-controls">
+            <label class="lbl" for="appliance-select">1. Тип техники</label>
+            <div class="chip-row" id="appliance-select">
+              <button type="button" class="chip active" data-app="washer">Стиральная машина</button>
+              <button type="button" class="chip" data-app="fridge">Холодильник</button>
+              <button type="button" class="chip" data-app="dishwasher">Посудомоечная машина</button>
+              <button type="button" class="chip" data-app="oven">Плита / духовой шкаф</button>
+            </div>
+
+            <label class="lbl" for="symptom-select">2. Что произошло</label>
+            <select id="symptom-select" class="field-input"></select>
+          </div>
+
+          <div class="diag-result" id="diag-result">
+            <p class="mono">ПРЕДВАРИТЕЛЬНАЯ ОЦЕНКА</p>
+            <h3 id="diag-title"></h3>
+            <p id="diag-desc"></p>
+            <button type="button" id="use-diag-btn" class="btn-blue">Передать в заявку мастеру</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rules" class="section section-dark">
+      <div class="container">
+        <p class="mono">ПОРЯДОК РАБОТЫ</p>
+        <h2>Как проходит ремонт</h2>
+        <div class="steps-row">
+          <div class="step-box">
+            <span class="step-num">01</span>
+            <h3>Заявка по телефону или через сайт</h3>
+            <p>Называете модель техники и симптом, согласовываем удобное время выезда мастера.</p>
+          </div>
+          <div class="step-box">
+            <span class="step-num">02</span>
+            <h3>Осмотр и точная смета</h3>
+            <p>Мастер находит причину неисправности и называет стоимость ремонта до начала работ.</p>
+          </div>
+          <div class="step-box">
+            <span class="step-num">03</span>
+            <h3>Ремонт и проверка</h3>
+            <p>Замена узла, тестовый запуск во всех режимах и оформление документов.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="request" class="section">
+      <div class="container form-wrap">
+        <div>
+          <p class="mono">ЗАЯВКА НА ВЫЕЗД</p>
+          <h2>Вызвать мастера в Старом Осколе</h2>
+          <p class="lead-sm">Заполните форму: она подготовит готовое сообщение для отправки на почту или звонка.</p>
+          <dl class="contacts-dl">
+            <div><dt>Телефон</dt><dd><a href="tel:+79511555805">+7 (951) 155-58-05</a></dd></div>
+            <div><dt>Почта</dt><dd><a href="mailto:torgsplus.2024@yandex.ru">torgsplus.2024@yandex.ru</a></dd></div>
+            <div><dt>Адрес юрлица</dt><dd>г. Старый Оскол, мкр. Олимпийский, д. 55</dd></div>
+          </dl>
+        </div>
+
+        <div class="form-card">
+          <form id="repair-form" novalidate>
+            <label class="lbl" for="r-name">Ваше имя</label>
+            <input id="r-name" class="field-input" type="text" placeholder="Например, Сергей" required>
+
+            <label class="lbl" for="r-phone">Телефон</label>
+            <input id="r-phone" class="field-input" type="tel" placeholder="+7 (951) 000-00-00" required>
+
+            <label class="lbl" for="r-issue">Техника и неисправность</label>
+            <textarea id="r-issue" class="field-input" rows="3" placeholder="Опишите проблему или воспользуйтесь экспресс-диагностикой выше" required></textarea>
+
+            <div class="chk-row">
+              <input type="checkbox" id="r-agree" checked required>
+              <label for="r-agree">
+                Согласен с <button type="button" class="link-btn" data-modal="privacy-modal">политикой данных</button> и <button type="button" class="link-btn" data-modal="offer-modal">условиями ремонта</button>.
+              </label>
+            </div>
+            <button type="submit" class="btn-blue full">Сформировать заявку</button>
+          </form>
+
+          <div id="r-result" class="r-result" hidden>
+            <pre id="r-preview"></pre>
+            <div class="actions">
+              <a id="r-mail" href="#" class="btn-blue">Отправить на почту</a>
+              <button type="button" id="r-copy" class="btn-border">Скопировать</button>
+            </div>
+            <p id="r-status" class="status-txt" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot-row">
+      <div>
+        <strong>ООО «ТОРГСЕРВИС ПЛЮС»</strong>
+        <p>ИНН 3100039800 · ОГРН 1243100012253 · Регистрация 04.12.2024 · г. Старый Оскол</p>
+      </div>
+      <div class="foot-links">
+        <button type="button" class="link-btn" data-modal="privacy-modal">Политика данных</button>
+        <button type="button" class="link-btn" data-modal="offer-modal">Публичная оферта</button>
+      </div>
+    </div>
+  </footer>
+
+  <div id="privacy-modal" class="modal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-box">
+      <div class="modal-head"><h3>Политика обработки персональных данных</h3><button type="button" class="modal-x" data-close>&times;</button></div>
+      <p>Оператор: ООО «ТОРГСЕРВИС ПЛЮС» (ИНН 3100039800, г. Старый Оскол, мкр. Олимпийский, д. 55, кв. 31).</p>
+      <p>Данные (имя, телефон, описание поломки) используются только для согласования выезда мастера и не передаются третьим лицам.</p>
+    </div>
+  </div>
+
+  <div id="offer-modal" class="modal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-box">
+      <div class="modal-head"><h3>Публичная оферта на ремонтные работы</h3><button type="button" class="modal-x" data-close>&times;</button></div>
+      <p>Итоговая стоимость ремонта определяется мастером после проведения диагностики и согласовывается с заказчиком до начала работ.</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
